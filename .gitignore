@@ -1,0 +1,38 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# 虚拟环境
+venv/
+env/
+.venv/
+
+# 本地配置（含真实路径，不入库；模板见 enviro.ini.example）
+enviro.ini
+
+# 工具缓存
+.pytest_cache/
+.mypy_cache/
+
+# 数据与产物
+factor_saved/
+flag/
+log/
+*.log
+
+# 大数据文件
+*.pkl
+*.parquet
+*.h5
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb

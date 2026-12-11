@@ -1,0 +1,31 @@
+# L2Alpha 配置示例。
+# 复制为 enviro.ini 后按实际路径修改：cp enviro.ini.example enviro.ini
+#
+# 任一配置项都可用环境变量覆盖，规则是 L2ALPHA_ + 键名大写，
+# 例如 L2ALPHA_TICKPATH=/your/tick/path 会盖掉下面的 tickPath。
+
+[factorConfig]
+# 项目根目录（Ray 的 working_dir 用，需能被 import）
+projectPath = /path/to/L2Alpha-open
+
+# 输入：逐笔行情 pkl 根目录，结构为 {base}/{securityId}/{YYYYMMDD}.pkl
+L2Path = /path/to/L2_pkl
+tickPath = /path/to/L2_pkl/tick
+transactionPath = /path/to/L2_pkl/transaction
+orderPath = /path/to/L2_pkl/order
+cancelPath = /path/to/L2_pkl/cancel
+
+# 输出
+factorPath = /path/to/factor_saved
+flagPath = /path/to/L2Alpha-open/flag
+logPath = /path/to/L2Alpha-open/log
+
+# 可选：每日可交易股票状态表（宽表，行=日期，列=股票，值="交易"）
+# 留空则自动扫描 tickPath / transactionPath 下当天有文件的股票
+trade_status_path =
+
+# 需要计算的因子名，逗号分隔，留空表示该类别不计算。
+# 三个类别只是分组标签，因子真正依赖哪些数据由它自己的 data_sources 声明。
+tickFactorNames = MidPrice,MicroPrice,OrderFlowImbalance
+tradeFactorNames = TradeVolume,TradeAmount
+mixFactorNames =

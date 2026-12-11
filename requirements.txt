@@ -1,0 +1,14 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# 运行时依赖
+pandas>=1.5.0
+numpy>=1.23.0
+ray>=2.0.0
+chinese-calendar>=1.0.0
+timebudget>=0.7.0
+
+# 开发/测试依赖
+pytest>=7.0.0
+mypy>=1.0.0
+
+# 可选：性能优化（util/order_flow.py 已标注 Numba 优化位置，默认不启用）
+# numba>=0.56.0
